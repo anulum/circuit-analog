@@ -20,6 +20,7 @@ CIRCUIT-ANALOG — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/circuit-analog)](https://api.reuse.software/info/github.com/anulum/circuit-analog)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17574/badge)](https://www.bestpractices.dev/projects/17574)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24982302.svg)](https://doi.org/10.5281/zenodo.24982302)
 
 Circuit Analog is being built to specify and execute deterministic transistor-level analogue circuit studies — covering operating points, small-signal and transient response, oscillator and phase-locked-loop jitter bounds, power-on and brown-out reset hysteresis above the minimum operating supply voltage, aged-silicon degradation margins, statistical Monte Carlo mismatch lower confidence bounds and dual-simulator consensus — completely without requiring AI. This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed SPICE study runner, Monte Carlo mismatch harness, dual-simulator comparator or qualified record schema.
 
@@ -86,7 +87,7 @@ Every future domain artefact will carry the platform's common provenance envelop
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
-- a hosted service, released package or DOI;
+- a hosted service or released package;
 - a performed simulation, hardware measurement or sign-off verdict.
 
 ## Licence
