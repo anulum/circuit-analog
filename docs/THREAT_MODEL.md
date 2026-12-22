@@ -23,11 +23,13 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - transistor netlists and post-extraction parasitics;
 - compiled `OSDI` compact models and corner decks;
 - stimulus waveforms and supply-ramp profiles.
 
 They grant no authority to:
+
 - import copyleft Python wrapper libraries in-process;
 - claim three-sigma yield from under-sampled Monte Carlo runs;
 - export confidential foundry corner waveforms without redaction and release approval;

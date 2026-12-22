@@ -17,6 +17,7 @@ Analogue blocks fail in silicon from supply brown-out hysteresis gaps, oscillato
 ## Decision
 
 **What Circuit Analog owns:**
+
 - analogue study;
 - analogue result;
 
@@ -41,6 +42,7 @@ Analogue blocks fail in silicon from supply brown-out hysteresis gaps, oscillato
 **What it cannot qualify:** unimplemented schemas, solvers, hardware or sign-off verdicts.
 
 **Architectural consequences:**
+
 - Circuit Analog owns transistor-level studies and results, dual-simulator consensus, ageing margins and `N >= 2,218` statistical yield bounds;
 - simulators and Verilog-A compilers execute strictly in separate processes with zero copyleft library linkage;
 - device physics extraction stays in Circuit Devices and coupled digital/analogue co-simulation stays in Circuit Mixed-Signal.

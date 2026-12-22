@@ -10,7 +10,7 @@ CIRCUIT-ANALOG — repository foundation
 
 # Support
 
-For questions about project scope, licensing or contributions, contact Miroslav Šotek, ANULUM, at protoscience@anulum.li.
+For questions about project scope, licensing or contributions, contact Miroslav Šotek, ANULUM, at <protoscience@anulum.li>.
 
 The repository foundation is under construction. There is no released package, analogue simulation service, installation support commitment or qualified SPICE deck. Do not rely on planned records for an operating-point, jitter, ageing or yield decision.
 

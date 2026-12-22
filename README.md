@@ -31,6 +31,7 @@ Circuit Analog is part of the **SC Neuromorphic Computing Systems** group (SC-NE
 </p>
 
 **What does not exist yet:**
+
 - a SPICE study runner, Monte Carlo harness or dual-simulator comparator;
 - a registered runtime record schema;
 - a qualified compact-model binary or post-extraction sign-off report.
@@ -60,6 +61,7 @@ Circuit Analog is part of the **SC Neuromorphic Computing Systems** group (SC-NE
 **Capability registration and handoffs:** Registers the analogue tool-profile manifest with Circuit Core and supplies analogue results to Circuit Mixed-Signal, Circuit Physical, Circuit Acceptance and Reliability Witness.
 
 **Explicit non-claims and operating boundaries:**
+
 - Every analogue study and verification rung works deterministically without machine learning.
 - It never links copyleft Python wrappers such as `PySpice` or `spicelib` (`GPL-3.0`): `ngspice`, `Xyce`, `OpenVAF-Reloaded` and `VACASK` execute strictly as separate child processes over file boundaries.
 - A Monte Carlo pass on fewer than `2,218` independent passing samples (or an effective sample size below `2,218` under weighted or importance sampling) at every corner is never reported as a `95 %` one-sided three-sigma (`99.865 %`) yield claim; smaller sample counts report `passed N samples` with their exact implied lower confidence bound.
@@ -67,6 +69,7 @@ Circuit Analog is part of the **SC Neuromorphic Computing Systems** group (SC-NE
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -87,6 +90,7 @@ Every future domain artefact will carry the platform's common provenance envelop
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a performed simulation, hardware measurement or sign-off verdict.
 
@@ -120,6 +124,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

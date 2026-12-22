@@ -13,6 +13,7 @@ CIRCUIT-ANALOG — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -28,12 +29,14 @@ CIRCUIT-ANALOG — repository foundation
 4. **Per-corner Monte Carlo mismatch evaluator** enforcing sample-size and one-sided confidence-bound reporting.
 
 **Enrolled with every implementation change:**
+
 - strict native typing and linting;
 - native documentation;
 - meaningful statement and branch coverage;
 - affected boundary tests and benchmarks.
 
 **Requires its own evidence and explicit approval:**
+
 - admitting any proprietary SPICE engine;
 - downward summary release from confidential PDK runs;
 - public activation and release.
