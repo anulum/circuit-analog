@@ -42,7 +42,7 @@ The Python repository controls and their dedicated tests are enrolled in:
 ## Evidence limits
 
 - **Pre-layout netlists.** Schematic SPICE results do not include layout parasitics.
-- **Sample counts.** Fewer than `2,218` independent passing samples (or an effective sample size below `2,218` under importance weighting) at every corner cannot support a `95 %` one-sided three-sigma (`99.865 %`) yield statement.
+- **Sample counts.** Fewer than `2,218` independent passing samples at every corner cannot support a `95 %` one-sided three-sigma (`99.865 %`) yield statement. An effective sample size under importance weighting does not support it at any size.
 - **Workflows.** A static workflow policy check is not hosted execution.
 
 **The maintained repository controls do not establish:**

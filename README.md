@@ -64,7 +64,7 @@ Circuit Analog is part of the **SC Neuromorphic Computing Systems** group (SC-NE
 
 - Every analogue study and verification rung works deterministically without machine learning.
 - It never links copyleft Python wrappers such as `PySpice` or `spicelib` (`GPL-3.0`): `ngspice`, `Xyce`, `OpenVAF-Reloaded` and `VACASK` execute strictly as separate child processes over file boundaries.
-- A Monte Carlo pass on fewer than `2,218` independent passing samples (or an effective sample size below `2,218` under weighted or importance sampling) at every corner is never reported as a `95 %` one-sided three-sigma (`99.865 %`) yield claim; smaller sample counts report `passed N samples` with their exact implied lower confidence bound.
+- A Monte Carlo pass on fewer than `2,218` independent passing samples at every corner is never reported as a `95 %` one-sided three-sigma (`99.865 %`) yield claim, and an effective sample size under weighted or importance sampling never supports it; smaller sample counts report `passed N samples` with their exact implied lower confidence bound.
 
 ## Current tooling
 
