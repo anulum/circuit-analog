@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Commercial license available
-# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
-# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# © Concepts 1996–2027 Miroslav Šotek. All rights reserved.
+# © Code 2020–2027 Miroslav Šotek. All rights reserved.
 # ORCID: 0009-0009-3560-0851
 # Contact: www.anulum.li | protoscience@anulum.li
 # CIRCUIT-ANALOG — local repository metadata validation
@@ -22,7 +22,7 @@ REPOSITORY_NAME = "CIRCUIT-ANALOG"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/circuit-analog"
-LOCK_SHA256 = "4729abcb2f6cdd46e99b6545dc3f9623e6ef209f6ffca306b917d29699b88ec6"
+LOCK_SHA256 = "d5eda8b2f0c235aed61b1929f77182ddef156a7f4a84a6a7231465203d1f2f48"
 MAX_INPUT_BYTES = 1_048_576
 #: The two record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
